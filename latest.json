@@ -1,6 +1,6 @@
 {
-  "version": "10.29",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.29/ansy-conta-setup-10.29.exe",
-  "sha256": "14237b4927b619f89d2fddc190e860f361efbf70f8aba8a8e18f9003fc6ba703",
-  "notes": "D205 finalizat pentru formatul curent 2025–2026: registru de beneficiari cu justificative, toate cele 13 categorii de venit, centralizare anuală și rotunjire după însumare, validare locală cu programul oficial ANAF și PDF oficial. Declarație inițială și rectificative care includ numai beneficiarii modificați, cu valori zero pentru eliminări. Preluare XML din alte programe în ordinea inițială–rectificative, istoric nemodificabil, control concurență, export XML/PDF și dosar ZIP cu justificative. Nu calculează impozitul în locul modulelor de venit; raportează sumele efective documentate. Semnarea/depunerea sunt externe. Inventar 10.28 → 10.29: D205 trece de la Lipsă la Complet; instalator nou pentru actualizare manuală."
+  "version": "10.33",
+  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.33/ansy-conta-setup-10.33.exe",
+  "sha256": "63437e1e0a66c2c3bc52dc13b9ed6e3103565ce4b88835c76490f22cf9848fe8",
+  "notes": "Stornări și corecții parțiale sau integrale în lei și valută, cu păstrarea plăților și rambursărilor. Regimuri speciale TVA pentru marjă, turism, artă și importuri, scutiri documentate și revânzare în regim normal. Recalcularea costurilor stocurilor după corecții istorice, inclusiv retururi, reduceri comerciale și TVA nedeductibilă. Extinderi pentru avize și exportul XML al corecțiilor, cu păstrarea ultimului ban de TVA. Verificări locale; limitele și comparația față de 10.32 sunt în inventarul 10.33."
 }

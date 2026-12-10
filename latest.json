@@ -1,6 +1,6 @@
 {
-  "version": "10.33",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.33/ansy-conta-setup-10.33.exe",
-  "sha256": "63437e1e0a66c2c3bc52dc13b9ed6e3103565ce4b88835c76490f22cf9848fe8",
-  "notes": "Stornări și corecții parțiale sau integrale în lei și valută, cu păstrarea plăților și rambursărilor. Regimuri speciale TVA pentru marjă, turism, artă și importuri, scutiri documentate și revânzare în regim normal. Recalcularea costurilor stocurilor după corecții istorice, inclusiv retururi, reduceri comerciale și TVA nedeductibilă. Extinderi pentru avize și exportul XML al corecțiilor, cu păstrarea ultimului ban de TVA. Verificări locale; limitele și comparația față de 10.32 sunt în inventarul 10.33."
+  "version": "10.40",
+  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.40/ansy-conta-setup-10.40.exe",
+  "sha256": "6a598372930023f336128e063cdf341a91edeb4a084b9bd24fcce532b3bc982b",
+  "notes": "Tarife datate în facturi și comenzi în valută, plus ajustări și revocări selective în rate contractuale RON/FX. OP cu validare completă la salvare, PDF atomic, exporturi bancare BT/ING, istoric de loturi, reconciliere cu plățile și reluare după respingere documentată. Validări stricte și autorizare actualizată pentru exporturile salariale. Import XML extins cu identități confirmate, tratamente fiscale documentate și avize. Inventar comparativ 10.39 → 10.40, cu implementarea locală și verificările externe delimitate."
 }

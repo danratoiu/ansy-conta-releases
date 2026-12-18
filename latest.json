@@ -1,6 +1,6 @@
 {
-  "version": "10.68",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.68/ansy-conta-setup-10.68.exe",
-  "sha256": "8d44fcbc9de1830a683974e5371c4c6176e13cee68842d3a299e23b9b2f7f4d6",
-  "notes": "e-Factura — Reverificare locală pentru refuzurile K/G ale clienților externi. Verificarea originalului UBL și a copiei CII, detalii și dosar de control ZIP. Răspunsurile validatorului se păstrează integral. Include verificările contabile, importul și recuperarea datelor din 10.67."
+  "version": "10.72",
+  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.72/ansy-conta-setup-10.72.exe",
+  "sha256": "6c7b0abb5e4df863ed3a4abb67994e2a36c53abb94e957402f23cc7099df59be",
+  "notes": "Azur și sigla Pliu albastru sunt implicite. Din Setări → Preferințe poți schimba tema în toate ferestrele, inclusiv în formularele deschise. Tabelele, filele și comenzile urmează tema aleasă."
 }

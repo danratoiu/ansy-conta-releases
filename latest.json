@@ -1,6 +1,6 @@
 {
-  "version": "10.40",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.40/ansy-conta-setup-10.40.exe",
-  "sha256": "6a598372930023f336128e063cdf341a91edeb4a084b9bd24fcce532b3bc982b",
-  "notes": "Tarife datate în facturi și comenzi în valută, plus ajustări și revocări selective în rate contractuale RON/FX. OP cu validare completă la salvare, PDF atomic, exporturi bancare BT/ING, istoric de loturi, reconciliere cu plățile și reluare după respingere documentată. Validări stricte și autorizare actualizată pentru exporturile salariale. Import XML extins cu identități confirmate, tratamente fiscale documentate și avize. Inventar comparativ 10.39 → 10.40, cu implementarea locală și verificările externe delimitate."
+  "version": "10.68",
+  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.68/ansy-conta-setup-10.68.exe",
+  "sha256": "8d44fcbc9de1830a683974e5371c4c6176e13cee68842d3a299e23b9b2f7f4d6",
+  "notes": "e-Factura — Reverificare locală pentru refuzurile K/G ale clienților externi. Verificarea originalului UBL și a copiei CII, detalii și dosar de control ZIP. Răspunsurile validatorului se păstrează integral. Include verificările contabile, importul și recuperarea datelor din 10.67."
 }

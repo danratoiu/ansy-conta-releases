@@ -1,6 +1,6 @@
 {
-  "version": "10.74",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.74/ansy-conta-setup-10.74.exe",
-  "sha256": "a810619d1f07fb15d374cc05592b07fbf6c3a0bc406574329c2bef7a05ad4943",
-  "notes": "Copilot Azur · 50 de comenzi în 10 module. Deschide Asistent AI sau apasă Ctrl+Spațiu. Alege Comenzi pentru exemple, consultă rezultatele și confirmă separat orice modificare. Fișierele atașate se citesc local."
+  "version": "10.75",
+  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.75/ansy-conta-setup-10.75.exe",
+  "sha256": "96b80431127861ddff33dc23a37bff8c198a03afd23b0a7c9255bbc6a874513d",
+  "notes": "Copilot conversațional · Ctrl+Spațiu. Întreabă „Cui mai am de dat bani?”, continuă cu „Doar cele restante” și cere OP-uri pentru selecție. Compară cheltuielile, verifică soldurile, pregătește dosarul lunii și vezi asocierile din extras înainte de import. Poți activa interpretarea online și citirea răspunsurilor cu vocea Windows. Verifică și confirmă separat orice modificare."
 }

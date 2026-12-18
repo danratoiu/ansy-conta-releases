@@ -1,16 +1,16 @@
-ANSY CONTA 10.72 — PUBLICARE MANUALĂ
+ANSY CONTA 10.74 — PUBLICARE MANUALĂ
 
 Instalatorul a fost construit, dar nu este încă publicat pe GitHub.
-Încarcă ansy-conta-setup-10.72.exe ca atașament al unei GitHub Release.
+Încarcă ansy-conta-setup-10.74.exe ca atașament al unei GitHub Release.
 Pagina: https://github.com/danratoiu/ansy-conta-releases/releases/new
-Tag: v10.72. Atașează fișierul la secțiunea de binare, apoi apasă Publish release.
+Tag: v10.74. Atașează fișierul la secțiunea de binare, apoi apasă Publish release.
 Nu este suficient să creezi tag-ul: fișierul trebuie atașat și release-ul publicat, nu Draft.
 Adresa prevăzută în catalog este:
-https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.72/ansy-conta-setup-10.72.exe
+https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.74/ansy-conta-setup-10.74.exe
 
-Folosește exact numele ansy-conta-setup-10.72.exe pentru fișierul încărcat.
+Folosește exact numele ansy-conta-setup-10.74.exe pentru fișierul încărcat.
 În folderul release există deja o copie cu acest nume. Dacă folosești doar acest ZIP,
-copiază/redenumește Ansy Conta Setup 10.72.exe înainte de încărcare.
+copiază/redenumește Ansy Conta Setup 10.74.exe înainte de încărcare.
 Înainte de latest.json, rulează Verifica-Publicarea.ps1 din folderul acestui pachet.
 Scriptul descarcă fișierul pentru verificarea SHA-256; nu îl execută și nu instalează nimic.
 Numai după mesajul OK înlocuiește latest.json din rădăcina depozitului

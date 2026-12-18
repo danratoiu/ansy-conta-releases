@@ -1,6 +1,6 @@
 {
-  "version": "10.72",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.72/ansy-conta-setup-10.72.exe",
-  "sha256": "6c7b0abb5e4df863ed3a4abb67994e2a36c53abb94e957402f23cc7099df59be",
-  "notes": "Azur și sigla Pliu albastru sunt implicite. Din Setări → Preferințe poți schimba tema în toate ferestrele, inclusiv în formularele deschise. Tabelele, filele și comenzile urmează tema aleasă."
+  "version": "10.74",
+  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.74/ansy-conta-setup-10.74.exe",
+  "sha256": "a810619d1f07fb15d374cc05592b07fbf6c3a0bc406574329c2bef7a05ad4943",
+  "notes": "Copilot Azur · 50 de comenzi în 10 module. Deschide Asistent AI sau apasă Ctrl+Spațiu. Alege Comenzi pentru exemple, consultă rezultatele și confirmă separat orice modificare. Fișierele atașate se citesc local."
 }

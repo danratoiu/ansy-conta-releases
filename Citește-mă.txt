@@ -3,6 +3,13 @@ ANSY CONTA — INSTALARE WINDOWS
 1. Extrage fișierele din arhiva ZIP.
 2. Rulează fișierul „Ansy Conta Setup ... .exe”.
 3. Deschide Ansy Conta din meniul Start sau de pe desktop dacă ai ales scurtătura.
+4. La prima pornire, apasă „Copiază ID” și trimite ID-ul instalării emitentului.
+5. Lipește codul primit, apoi apasă „Activează”. Activarea se face offline.
+
+Perioada începe când activezi codul și continuă și când aplicația este închisă.
+Pentru prelungire, deschide Ajutor → Licență și reînnoire. După expirare este
+necesar un cod nou pentru același ID. Fiecare profil Windows are propriul ID.
+Salvează lucrul înainte de expirare. Activarea nu șterge datele firmelor.
 
 Instalatorul include aplicația și componentele Python necesare. Pentru a muta firmele
 de pe alt calculator, folosește backup și restaurare în Administrare → Întreținere BD.

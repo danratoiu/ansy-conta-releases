@@ -1,6 +1,6 @@
 {
-  "version": "10.76",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.76/ansy-conta-setup-10.76.exe",
-  "sha256": "9d30197a69c8bdd8f530c52208107b214adc495ae0d67b5c052e5d8d6dea1e06",
-  "notes": "Copilot în limbaj natural · Întreabă câte facturi ai primit sau emis și continuă cu întrebări despre sume, perioade și plăți. Trage marginea stângă pentru a lărgi panoul. Listele și rapoartele apar în ferestre separate. Apasă Esc pentru a închide fereastra activă."
+  "version": "10.77",
+  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.77/ansy-conta-setup-10.77.exe",
+  "sha256": "91bc13df42bf696ad641c474fb11c1115dc5f2f64f2276e9cae30833cb382fdd",
+  "notes": "Licențe cu activare offline. Copiază ID-ul instalării și introdu codul primit. Vezi timpul rămas în bara de stare și prelungește accesul din Ajutor → Licență și reînnoire. Când perioada expiră, introdu un cod nou pentru a relua lucrul."
 }

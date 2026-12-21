@@ -1,6 +1,7 @@
 {
-  "version": "10.77",
-  "url": "https://github.com/danratoiu/ansy-conta-releases/releases/download/v10.77/ansy-conta-setup-10.77.exe",
-  "sha256": "91bc13df42bf696ad641c474fb11c1115dc5f2f64f2276e9cae30833cb382fdd",
-  "notes": "Licențe cu activare offline. Copiază ID-ul instalării și introdu codul primit. Vezi timpul rămas în bara de stare și prelungește accesul din Ajutor → Licență și reînnoire. Când perioada expiră, introdu un cod nou pentru a relua lucrul."
+  "version": "10.78",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.78.exe",
+  "size": 93026479,
+  "sha256": "dc565812c3e4f6323239700087dba50d6e5cf6eccc93fba67c09fffe8950b832",
+  "notes": "În Ajutor → Verifică actualizări, Ansy Conta caută cea mai nouă versiune stabilă atât în depozitul GitHub, cât și în Releases. Vezi versiunea și dimensiunea înainte să confirmi. Aplicația verifică amprenta SHA-256 înainte de instalare."
 }

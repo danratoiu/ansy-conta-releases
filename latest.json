@@ -1,7 +1,7 @@
 {
-  "version": "10.82",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.82.exe",
-  "size": 93237879,
-  "sha256": "73ab749038abd1484767965403bd6e55d55ae2da174290198817fffa7a1c69ca",
-  "notes": "Din Acasă poți crea facturi și parteneri, înregistra încasări și plăți sau pregăti ordine de plată. Analiza lunară compară rezultatele și permite export PDF și Excel. Verifică restanțele pe vechimi și urmărește soldul estimat în Calendar financiar. Caută documente și persoane cu Ctrl+K. Cere o analiză locală în Copilot din detaliile indicatorilor."
+  "version": "10.83",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.83.exe",
+  "size": 93336454,
+  "sha256": "1f22acca0f7b88eebc6097f2e10b2914432e20e0180df28084cb39c8233fe958",
+  "notes": "Deschide Astăzi pentru scadențe, facturi nevalidate și mișcări bancare neasociate. Planificatorul de plăți ține cont de rezerva aleasă și pregătește ordinele de plată în lot. Compară firmele în Situație societăți. Deschide fișa partenerului prin dublu clic și consultă istoricul facturii. Copilot analizează local întârzierile și disponibilul pentru plăți."
 }

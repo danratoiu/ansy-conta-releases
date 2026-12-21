@@ -34,7 +34,9 @@ Ajutor → Notificări deschide scadențele, avertizările de licență și actu
 Din Acasă → Creează sau Diverse → Acțiuni rapide poți deschide un formular nou.
 În Analiză lunară compari rezultatele, iar în Calendar financiar vezi scadențele.
 Apasă Ctrl+K pentru căutare sau Analizează cu Copilot în detaliile indicatorilor.
-Pentru detalii caută 10.82 în Manualul de utilizare.
+Din Acasă deschide Astăzi, Plan de plăți sau Societăți. În Clienți și Furnizori,
+fă dublu clic pentru fișa completă. Din factură poți deschide Cronologie.
+Pentru planificare, analize în Copilot și exemple caută 10.83 în Manualul de utilizare.
 
 ACTUALIZĂRI
 

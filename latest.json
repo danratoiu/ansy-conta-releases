@@ -1,7 +1,7 @@
 {
-  "version": "10.83",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.83.exe",
-  "size": 93336454,
-  "sha256": "1f22acca0f7b88eebc6097f2e10b2914432e20e0180df28084cb39c8233fe958",
-  "notes": "Deschide Astăzi pentru scadențe, facturi nevalidate și mișcări bancare neasociate. Planificatorul de plăți ține cont de rezerva aleasă și pregătește ordinele de plată în lot. Compară firmele în Situație societăți. Deschide fișa partenerului prin dublu clic și consultă istoricul facturii. Copilot analizează local întârzierile și disponibilul pentru plăți."
+  "version": "10.84",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.84.exe",
+  "size": 93434352,
+  "sha256": "143f9d8dbfbd27a2d7c850f90e5f4963df93c055aa6ca26c9a707719509df6c4",
+  "notes": "Planificatorul permite plăți parțiale, priorități pe furnizori, distribuire între conturi și salvarea planului. Pregătește fișiere pentru BT, ING și BRD împreună cu OP-urile PDF. În Urmărire plăți verifici ordinele și confirmi asocierile certe din extras. Prognoză financiară compară scenarii pe 30, 60 și 90 de zile. Copilot poate recalcula planul și verifica ultimul extras importat."
 }

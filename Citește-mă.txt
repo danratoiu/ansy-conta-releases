@@ -36,7 +36,9 @@ Din Acasă → Creează sau Diverse → Acțiuni rapide poți deschide un formul
 Apasă Ctrl+K pentru căutare sau Analizează cu Copilot în detaliile indicatorilor.
 Din Acasă deschide Astăzi, Plan de plăți sau Societăți. În Clienți și Furnizori,
 fă dublu clic pentru fișa completă. Din factură poți deschide Cronologie.
-Pentru planificare, analize în Copilot și exemple caută 10.83 în Manualul de utilizare.
+În Diverse găsești Planificator de plăți, Urmărire plăți și Prognoză financiară.
+Fișierele bancare se generează local. Transmiterea și autorizarea se fac la bancă.
+Pentru planificare, reconciliere și exemple în Copilot caută 10.84 în Manualul de utilizare.
 
 ACTUALIZĂRI
 

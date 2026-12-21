@@ -1,15 +1,15 @@
-ANSY CONTA 10.83 — PUBLICARE MANUALĂ
+ANSY CONTA 10.84 — PUBLICARE MANUALĂ
 
 Instalatorul a fost construit, dar nu este încă publicat pe GitHub.
 Publică prin GitHub Desktop în rădăcina depozitului danratoiu/ansy-conta-releases,
-pe ramura main. Folosește ansy-conta-setup-10.83.exe și latest.json din acest
+pe ramura main. Folosește ansy-conta-setup-10.84.exe și latest.json din acest
 pachet. Catalogul indică direct fișierul din depozit, inclusiv pentru versiunile vechi.
 Adresa prevăzută în catalog este:
-https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.83.exe
+https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.84.exe
 
-Folosește exact numele ansy-conta-setup-10.83.exe pentru fișierul încărcat.
+Folosește exact numele ansy-conta-setup-10.84.exe pentru fișierul încărcat.
 În folderul release există deja o copie cu acest nume. Dacă folosești doar acest ZIP,
-copiază/redenumește Ansy Conta Setup 10.83.exe înainte de încărcare.
+copiază/redenumește Ansy Conta Setup 10.84.exe înainte de încărcare.
 Înainte de latest.json, rulează Verifica-Publicarea.ps1 din folderul acestui pachet.
 Scriptul descarcă fișierul pentru verificarea SHA-256; nu îl execută și nu instalează nimic.
 Numai după mesajul OK înlocuiește latest.json din rădăcina depozitului

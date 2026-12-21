@@ -28,7 +28,9 @@ o captură și acoperi zonele sensibile cu mouse-ul. Verifică descrierea, captu
 
 ACTUALIZĂRI
 
-La pornire, aplicația verifică în fundal dacă există o versiune nouă.
+La pornire și apoi la fiecare două ore, aplicația verifică în fundal dacă există
+o versiune nouă. Când apare balonul de jos, apasă pe el pentru detalii și
+confirmarea descărcării și instalării. Dacă alegi Nu, poți reveni la balon.
 În Ajutor → Istoric versiuni poți dezactiva verificarea automată.
 În Ajutor → Verifică actualizări, aplicația caută ultima versiune stabilă în
 depozitul oficial GitHub și în Releases. Înainte de instalare verifică amprenta

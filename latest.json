@@ -1,7 +1,7 @@
 {
-  "version": "10.79",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.79.exe",
-  "size": 93072143,
-  "sha256": "a0d0161fcb17b1547f50e48aa32d17415e23b4b1eb2152eb5909409ad164a0c0",
-  "notes": "În Ajutor → Primii pași poți crea o firmă, importa o bază SAGA, încerca o firmă demonstrativă sau porni turul aplicației. Din Raportează o problemă poți salva un diagnostic și o captură cu date sensibile mascate. Verificarea actualizărilor se face în fundal la pornire. În Istoric versiuni poți căuta noutăți și schimba această opțiune. Descărcarea și instalarea pornesc numai cu acordul tău."
+  "version": "10.80",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.80.exe",
+  "size": 93079438,
+  "sha256": "a2da7cb14db921418ddf8844e9abc8853c921e876c89aeda17b5f73b5046c139",
+  "notes": "Când există o versiune nouă, apare un balon lângă versiunea instalată, în partea de jos a ferestrei. Apasă pe el ca să vezi noutățile și să confirmi descărcarea și instalarea. Dacă alegi Nu, balonul rămâne disponibil. Verificarea automată se face la pornire și apoi la fiecare două ore. O poți opri din Ajutor → Istoric versiuni."
 }

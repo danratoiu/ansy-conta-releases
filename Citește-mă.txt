@@ -11,6 +11,12 @@ verifică și cu aplicația închisă, în sesiunea ta. Aplicația descarcă ace
 listă publică de pe GitHub pentru toți utilizatorii. ID-ul instalării, codul și
 datele firmelor rămân locale. Revocările primite rămân aplicate și offline.
 
+Începând cu 10.87, instalatorul repară automat sarcina Windows dacă păstrezi
+bifată opțiunea de verificare în fundal. Actualizarea păstrează alegerea
+anterioară. Dacă ai debifat opțiunea, o poți reactiva la reinstalare.
+Cu Ansy Conta închisă, verificarea se face cât timp ai o sesiune Windows
+deschisă. După reconectare, lista se aplică la următoarea sincronizare reușită.
+
 Perioada începe când activezi codul și continuă și când aplicația este închisă.
 Pentru prelungire, deschide Ajutor → Licență și reînnoire. După expirare este
 necesar un cod nou pentru același ID. Fiecare profil Windows are propriul ID.

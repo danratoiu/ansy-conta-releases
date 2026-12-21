@@ -1,7 +1,7 @@
 {
-  "version": "10.86",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.86.exe",
-  "size": 93552624,
-  "sha256": "6dfea8cf8c149e20ff30bee29b584f3ee6bf178e1541701eaa26e9c241529129",
-  "notes": "Licențele retrase de emitent sunt verificate la deschidere și periodic, inclusiv în fundal dacă alegi această opțiune la instalare. Codurile retrase sunt memorate local. Poți reactiva același calculator cu un cod nou. Actualizarea include centrul de încasări, notificările, reconcilierea și prognoza din 10.85."
+  "version": "10.87",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.87.exe",
+  "size": 93564460,
+  "sha256": "7db5f1fd5609066c8dca3e9e335f2756f7b5a26ef2aba88d2798f91ad94de137",
+  "notes": "Instalatorul repară automat verificarea licenței în fundal dacă opțiunea este bifată. Cu Ansy Conta închisă, Windows verifică lista la fiecare 5 minute cât timp ești conectat la Windows și ai internet. Dacă ai debifat opțiunea, actualizarea îți păstrează alegerea."
 }

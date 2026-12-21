@@ -15,9 +15,24 @@ Instalatorul include aplicația și componentele Python necesare. Pentru a muta 
 de pe alt calculator, folosește backup și restaurare în Administrare → Întreținere BD.
 Actualizările păstrează baza de date din profilul Windows.
 
+PRIMII PAȘI
+
+După închiderea noutăților, un profil fără firme afișează ghidul de pornire.
+În Ajutor → Primii pași poți crea o firmă, importa o copie SAGA, crea sau
+redeschide firma demonstrativă și parcurge turul aplicației.
+Păstrează documentele reale într-o societate separată de firma demonstrativă.
+
+Pentru a descrie o eroare, alege Ajutor → Raportează o problemă. Poți atașa
+o captură și acoperi zonele sensibile cu mouse-ul. Verifică descrierea, captura
+și diagnosticul înainte de a distribui arhiva ZIP. Raportul se salvează local.
+
 ACTUALIZĂRI
 
-În Ajutor → Verifică actualizări, aplicația folosește automat catalogul oficial. Verificarea devine operațională după publicarea catalogului și a pachetului.
+La pornire, aplicația verifică în fundal dacă există o versiune nouă.
+În Ajutor → Istoric versiuni poți dezactiva verificarea automată.
+În Ajutor → Verifică actualizări, aplicația caută ultima versiune stabilă în
+depozitul oficial GitHub și în Releases. Înainte de instalare verifică amprenta
+SHA-256 a fișierului. Dacă ai configurat un catalog extern, acesta se păstrează.
 Salvează lucrul înainte de a confirma instalarea unei versiuni noi.
 
 Importul fișierelor SAGA .FDB necesită separat utilitarele Firebird 3 pentru SAGA.

@@ -1,7 +1,7 @@
 {
-  "version": "10.78",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.78.exe",
-  "size": 93026479,
-  "sha256": "dc565812c3e4f6323239700087dba50d6e5cf6eccc93fba67c09fffe8950b832",
-  "notes": "În Ajutor → Verifică actualizări, Ansy Conta caută cea mai nouă versiune stabilă atât în depozitul GitHub, cât și în Releases. Vezi versiunea și dimensiunea înainte să confirmi. Aplicația verifică amprenta SHA-256 înainte de instalare."
+  "version": "10.79",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.79.exe",
+  "size": 93072143,
+  "sha256": "a0d0161fcb17b1547f50e48aa32d17415e23b4b1eb2152eb5909409ad164a0c0",
+  "notes": "În Ajutor → Primii pași poți crea o firmă, importa o bază SAGA, încerca o firmă demonstrativă sau porni turul aplicației. Din Raportează o problemă poți salva un diagnostic și o captură cu date sensibile mascate. Verificarea actualizărilor se face în fundal la pornire. În Istoric versiuni poți căuta noutăți și schimba această opțiune. Descărcarea și instalarea pornesc numai cu acordul tău."
 }

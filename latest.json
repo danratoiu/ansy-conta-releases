@@ -1,7 +1,7 @@
 {
-  "version": "10.80",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.80.exe",
-  "size": 93079438,
-  "sha256": "a2da7cb14db921418ddf8844e9abc8853c921e876c89aeda17b5f73b5046c139",
-  "notes": "Când există o versiune nouă, apare un balon lângă versiunea instalată, în partea de jos a ferestrei. Apasă pe el ca să vezi noutățile și să confirmi descărcarea și instalarea. Dacă alegi Nu, balonul rămâne disponibil. Verificarea automată se face la pornire și apoi la fiecare două ore. O poți opri din Ajutor → Istoric versiuni."
+  "version": "10.82",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.82.exe",
+  "size": 93237879,
+  "sha256": "73ab749038abd1484767965403bd6e55d55ae2da174290198817fffa7a1c69ca",
+  "notes": "Din Acasă poți crea facturi și parteneri, înregistra încasări și plăți sau pregăti ordine de plată. Analiza lunară compară rezultatele și permite export PDF și Excel. Verifică restanțele pe vechimi și urmărește soldul estimat în Calendar financiar. Caută documente și persoane cu Ctrl+K. Cere o analiză locală în Copilot din detaliile indicatorilor."
 }

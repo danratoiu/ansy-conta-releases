@@ -26,6 +26,16 @@ Pentru a descrie o eroare, alege Ajutor → Raportează o problemă. Poți ataș
 o captură și acoperi zonele sensibile cu mouse-ul. Verifică descrierea, captura
 și diagnosticul înainte de a distribui arhiva ZIP. Raportul se salvează local.
 
+ECRANUL PRINCIPAL
+
+În Setări → Personalizează accesul rapid poți alege și reordona șase favorite.
+În Diverse găsești Panou financiar și Documente recente. Clopoțelul sau
+Ajutor → Notificări deschide scadențele, avertizările de licență și actualizările.
+Din Acasă → Creează sau Diverse → Acțiuni rapide poți deschide un formular nou.
+În Analiză lunară compari rezultatele, iar în Calendar financiar vezi scadențele.
+Apasă Ctrl+K pentru căutare sau Analizează cu Copilot în detaliile indicatorilor.
+Pentru detalii caută 10.82 în Manualul de utilizare.
+
 ACTUALIZĂRI
 
 La pornire și apoi la fiecare două ore, aplicația verifică în fundal dacă există

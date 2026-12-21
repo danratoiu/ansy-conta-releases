@@ -4,7 +4,12 @@ ANSY CONTA — INSTALARE WINDOWS
 2. Rulează fișierul „Ansy Conta Setup ... .exe”.
 3. Deschide Ansy Conta din meniul Start sau de pe desktop dacă ai ales scurtătura.
 4. La prima pornire, apasă „Copiază ID” și trimite ID-ul instalării emitentului.
-5. Lipește codul primit, apoi apasă „Activează”. Activarea se face offline.
+5. Lipește codul primit, apoi apasă „Activează”. Codul se poate activa și offline.
+De la 10.86 se verifică lista semnată de revocări la pornire, la activare și
+la 5 minute. Cu opțiunea de instalare pentru verificare în fundal, Windows
+verifică și cu aplicația închisă, în sesiunea ta. Aplicația descarcă aceeași
+listă publică de pe GitHub pentru toți utilizatorii. ID-ul instalării, codul și
+datele firmelor rămân locale. Revocările primite rămân aplicate și offline.
 
 Perioada începe când activezi codul și continuă și când aplicația este închisă.
 Pentru prelungire, deschide Ajutor → Licență și reînnoire. După expirare este
@@ -38,7 +43,8 @@ Din Acasă deschide Astăzi, Plan de plăți sau Societăți. În Clienți și F
 fă dublu clic pentru fișa completă. Din factură poți deschide Cronologie.
 În Diverse găsești Planificator de plăți, Urmărire plăți și Prognoză financiară.
 Fișierele bancare se generează local. Transmiterea și autorizarea se fac la bancă.
-Pentru planificare, reconciliere și exemple în Copilot caută 10.84 în Manualul de utilizare.
+În Diverse găsești Centru de încasări, Notificări de plată și Reconciliere încasări.
+Pentru estimări, ciorne de e-mail și exemple în Copilot caută 10.85 în Manualul de utilizare.
 
 ACTUALIZĂRI
 

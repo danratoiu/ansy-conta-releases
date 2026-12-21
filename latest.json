@@ -1,7 +1,7 @@
 {
-  "version": "10.84",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.84.exe",
-  "size": 93434352,
-  "sha256": "143f9d8dbfbd27a2d7c850f90e5f4963df93c055aa6ca26c9a707719509df6c4",
-  "notes": "Planificatorul permite plăți parțiale, priorități pe furnizori, distribuire între conturi și salvarea planului. Pregătește fișiere pentru BT, ING și BRD împreună cu OP-urile PDF. În Urmărire plăți verifici ordinele și confirmi asocierile certe din extras. Prognoză financiară compară scenarii pe 30, 60 și 90 de zile. Copilot poate recalcula planul și verifica ultimul extras importat."
+  "version": "10.86",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.86.exe",
+  "size": 93552624,
+  "sha256": "6dfea8cf8c149e20ff30bee29b584f3ee6bf178e1541701eaa26e9c241529129",
+  "notes": "Licențele retrase de emitent sunt verificate la deschidere și periodic, inclusiv în fundal dacă alegi această opțiune la instalare. Codurile retrase sunt memorate local. Poți reactiva același calculator cu un cod nou. Actualizarea include centrul de încasări, notificările, reconcilierea și prognoza din 10.85."
 }

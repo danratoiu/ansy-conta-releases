@@ -11,6 +11,14 @@ verifică și cu aplicația închisă, în sesiunea ta. Aplicația descarcă ace
 listă publică de pe GitHub pentru toți utilizatorii. ID-ul instalării, codul și
 datele firmelor rămân locale. Revocările primite rămân aplicate și offline.
 
+Codurile AC2 necesită 10.91 sau mai nou. În Ajutor → Licență și reînnoire
+vezi dacă perioada activă include Copilot. Codurile AC1 existente păstrează
+accesul la asistent. Serviciile OpenAI se configurează separat.
+
+Din 10.91, în Administrare → Configurare societăți, alege Adaug sau Modific,
+introdu codul fiscal și apasă „Preia din ANAF…”. Compară datele, bifează
+câmpurile dorite și apasă „Completează”. Formularul se salvează prin „Salvez”.
+
 Din 10.90, deschide Ajutor → Manual de utilizare sau apasă Ctrl+F1 din
 ecranul de lucru pentru a consulta ghidul lui. Poți păstra manualul deschis
 lângă document. Caută cu Ctrl+F, inclusiv fără diacritice. Pentru o copie
@@ -43,12 +51,18 @@ Actualizările păstrează baza de date din profilul Windows.
 
 DEZINSTALARE ȘI REINSTALARE CURATĂ
 
-Instalează 10.88 peste versiunea anterioară înainte de dezinstalare.
+Pentru a folosi noul dezinstalator, instalează 10.91 prin actualizare.
+La „Actualizare sau reparare” rămân atât licența, cât și baza de date.
+La „Instalare nouă” se cere un cod pentru un ID nou, inclusiv dacă activarea
+era permanentă. Poți păstra sau șterge baza existentă. Ștergerea bazei active
+elimină și istoricul local Copilot aferent și legătura web. Copiile existente
+din salv_bd rămân disponibile. O instalare nouă cu activare veche necesită
+confirmare interactivă.
 Fă o copie de siguranță a firmelor în afara dosarelor aplicației. Închide
 Ansy Conta, apoi în Windows alege Setări → Aplicații → Aplicații instalate
-→ Ansy Conta → Dezinstalare. Implicit, datele și licența se păstrează.
-Pentru o instalare curată alege „Șterge toate datele locale” și confirmă
-„Da, șterge definitiv”. Sunt eliminate firmele, copiile din profilul aplicației,
+→ Ansy Conta → Dezinstalare. Implicit, datele locale se păstrează.
+Pentru ștergere completă alege „Șterge toate datele locale” și confirmă
+în ultima fereastră. Sunt eliminate firmele, copiile din profilul aplicației,
 preferințele și activarea utilizatorului curent, inclusiv cea permanentă.
 La reinstalare, cere un cod pentru noul ID. Generatorul de licențe și copiile
 salvate separat sunt păstrate. Dezinstalarea silențioasă păstrează profilul.

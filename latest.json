@@ -1,7 +1,7 @@
 {
-  "version": "10.90",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.90.exe",
-  "size": 93880078,
-  "sha256": "0e209d75bf90b93c9c12940d1907438a743cd6da240cbda1dee74db7eb9838d9",
-  "notes": "Manualul de utilizare din Ajutor are ghiduri pentru fiecare comandă, pași de lucru, exemple, căutare fără diacritice și export HTML. Ctrl+F1 deschide manualul fără să închidă documentul curent."
+  "version": "10.91",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.91.exe",
+  "size": 93901832,
+  "sha256": "fd781cf93cb099e925dc036763bcbdff3f68084130ddb93720766cd2c1652026",
+  "notes": "Poți prelua datele firmei din ANAF după CUI. Noile licențe AC2 permit acces cu sau fără Copilot. Dezinstalarea se oprește fără să repete întrebările dacă un fișier este blocat. La instalare nouă alegi dacă păstrezi firmele și primești un ID nou. Actualizarea din program păstrează firmele și licența."
 }

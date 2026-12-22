@@ -12,8 +12,11 @@ listă publică de pe GitHub pentru toți utilizatorii. ID-ul instalării, codul
 datele firmelor rămân locale. Revocările primite rămân aplicate și offline.
 
 Codurile AC2 necesită 10.91 sau mai nou. În Ajutor → Licență și reînnoire
-vezi dacă perioada activă include Copilot. Codurile AC1 existente păstrează
-accesul la asistent. Serviciile OpenAI se configurează separat.
+vezi dacă perioada activă include Copilot. Codurile AC1 includ inițial Copilot.
+Din 10.92 emitentul poate schimba această opțiune pentru codul existent.
+Apasă „Verifică online” în centrul de licențiere pentru a prelua setarea.
+Ea se verifică și automat odată cu revocările. Offline păstrezi ultima
+opțiune verificată. Serviciile OpenAI se configurează separat.
 
 Din 10.91, în Administrare → Configurare societăți, alege Adaug sau Modific,
 introdu codul fiscal și apasă „Preia din ANAF…”. Compară datele, bifează
@@ -51,7 +54,7 @@ Actualizările păstrează baza de date din profilul Windows.
 
 DEZINSTALARE ȘI REINSTALARE CURATĂ
 
-Pentru a folosi noul dezinstalator, instalează 10.91 prin actualizare.
+Pentru a folosi noul dezinstalator, instalează 10.91 sau mai nou prin actualizare.
 La „Actualizare sau reparare” rămân atât licența, cât și baza de date.
 La „Instalare nouă” se cere un cod pentru un ID nou, inclusiv dacă activarea
 era permanentă. Poți păstra sau șterge baza existentă. Ștergerea bazei active

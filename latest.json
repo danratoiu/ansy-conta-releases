@@ -1,7 +1,7 @@
 {
-  "version": "10.91",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.91.exe",
-  "size": 93901832,
-  "sha256": "fd781cf93cb099e925dc036763bcbdff3f68084130ddb93720766cd2c1652026",
-  "notes": "Poți prelua datele firmei din ANAF după CUI. Noile licențe AC2 permit acces cu sau fără Copilot. Dezinstalarea se oprește fără să repete întrebările dacă un fișier este blocat. La instalare nouă alegi dacă păstrezi firmele și primești un ID nou. Actualizarea din program păstrează firmele și licența."
+  "version": "10.92",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.92.exe",
+  "size": 93888995,
+  "sha256": "8829dec5b792f1acd304d885f0b13dc05d8a202f58573c95ba794da3235f25c8",
+  "notes": "Emitentul poate activa sau dezactiva Copilot pentru un cod deja emis. La sincronizare, aplicația actualizează accesul fără să schimbe durata licenței. Poți verifica imediat din Ajutor → Licență și reînnoire → Verifică online."
 }

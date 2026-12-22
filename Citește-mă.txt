@@ -11,6 +11,21 @@ verifică și cu aplicația închisă, în sesiunea ta. Aplicația descarcă ace
 listă publică de pe GitHub pentru toți utilizatorii. ID-ul instalării, codul și
 datele firmelor rămân locale. Revocările primite rămân aplicate și offline.
 
+Din 10.90, deschide Ajutor → Manual de utilizare sau apasă Ctrl+F1 din
+ecranul de lucru pentru a consulta ghidul lui. Poți păstra manualul deschis
+lângă document. Caută cu Ctrl+F, inclusiv fără diacritice. Pentru o copie
+pe care o poți consulta în browser fără internet, apasă „Salvează manualul HTML”.
+
+Din 10.89, în Ajutor → Licență și reînnoire → Confirmări online poți opri
+confirmarea semnată a activării și a primirii revocărilor. Emitentul primește
+amprenta codului și datele evenimentului prin ansy-confirmari.dan-ratoiu.chatgpt.site.
+Ajutor → Testare licență folosește un ID și o bază de date separate.
+Ajutor → Diagnostic instalare verifică fișierele și starea sarcinii Windows.
+Înainte de ștergerea datelor la dezinstalare poți salva o copie verificată
+a firmelor din profilul principal. Fișierul .sqlite3 nu este criptat. Păstrează-l
+într-un dosar protejat. După reinstalare și activare deschide Administrare →
+Întreținere BD → Restaurare → Alege arhiva…
+
 Începând cu 10.87, instalatorul repară automat sarcina Windows dacă păstrezi
 bifată opțiunea de verificare în fundal. Actualizarea păstrează alegerea
 anterioară. Dacă ai debifat opțiunea, o poți reactiva la reinstalare.
@@ -25,6 +40,18 @@ Salvează lucrul înainte de expirare. Activarea nu șterge datele firmelor.
 Instalatorul include aplicația și componentele Python necesare. Pentru a muta firmele
 de pe alt calculator, folosește backup și restaurare în Administrare → Întreținere BD.
 Actualizările păstrează baza de date din profilul Windows.
+
+DEZINSTALARE ȘI REINSTALARE CURATĂ
+
+Instalează 10.88 peste versiunea anterioară înainte de dezinstalare.
+Fă o copie de siguranță a firmelor în afara dosarelor aplicației. Închide
+Ansy Conta, apoi în Windows alege Setări → Aplicații → Aplicații instalate
+→ Ansy Conta → Dezinstalare. Implicit, datele și licența se păstrează.
+Pentru o instalare curată alege „Șterge toate datele locale” și confirmă
+„Da, șterge definitiv”. Sunt eliminate firmele, copiile din profilul aplicației,
+preferințele și activarea utilizatorului curent, inclusiv cea permanentă.
+La reinstalare, cere un cod pentru noul ID. Generatorul de licențe și copiile
+salvate separat sunt păstrate. Dezinstalarea silențioasă păstrează profilul.
 
 PRIMII PAȘI
 

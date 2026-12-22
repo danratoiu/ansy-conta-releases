@@ -1,7 +1,7 @@
 {
-  "version": "10.87",
-  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.87.exe",
-  "size": 93564460,
-  "sha256": "7db5f1fd5609066c8dca3e9e335f2756f7b5a26ef2aba88d2798f91ad94de137",
-  "notes": "Instalatorul repară automat verificarea licenței în fundal dacă opțiunea este bifată. Cu Ansy Conta închisă, Windows verifică lista la fiecare 5 minute cât timp ești conectat la Windows și ai internet. Dacă ai debifat opțiunea, actualizarea îți păstrează alegerea."
+  "version": "10.90",
+  "url": "https://raw.githubusercontent.com/danratoiu/ansy-conta-releases/main/ansy-conta-setup-10.90.exe",
+  "size": 93880078,
+  "sha256": "0e209d75bf90b93c9c12940d1907438a743cd6da240cbda1dee74db7eb9838d9",
+  "notes": "Manualul de utilizare din Ajutor are ghiduri pentru fiecare comandă, pași de lucru, exemple, căutare fără diacritice și export HTML. Ctrl+F1 deschide manualul fără să închidă documentul curent."
 }
